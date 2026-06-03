@@ -1,0 +1,5 @@
+pandas
+pdfplumber
+openpyxl
+customtkinter
+pyspellchecker

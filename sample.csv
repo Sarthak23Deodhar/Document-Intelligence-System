@@ -1,0 +1,26 @@
+ID,Product,Category,Brand,Stock,Price,Rating
+1,ThinkPad T14,Electronics,Lenovo,15,85000,4.8
+2,MacBook Air M2,Electronics,Apple,8,105000,4.9
+3,Ergonomic Office Chair,Furniture,Herman Miller,5,115000,4.7
+4,Wireless Noise Cancelling Headphones,Electronics,Sony,22,25000,4.6
+5,Mechanical Keyboard,Electronics,Keychron,0,8500,4.5
+6,Gaming Mouse,Electronics,Logitech,34,4500,4.3
+7,Standing Desk,Furniture,FlexiSpot,12,35000,4.6
+8,27-inch 4K Monitor,Electronics,Dell,18,32000,4.7
+9,USB-C Hub,Accessories,Anker,50,3500,4.4
+10,Leather Laptop Sleeve,Accessories,Bellroy,0,4500,4.8
+11,Webcam 1080p,Electronics,Logitech,20,6500,4.2
+12,Desk Lamp with Wireless Charger,Furniture,Xiaomi,45,2500,4.3
+13,Smartwatch Series 8,Electronics,Apple,14,42000,4.8
+14,Bluetooth Speaker,Electronics,JBL,30,8500,4.5
+15,Wireless Earbuds,Electronics,Samsung,25,12000,4.4
+16,External SSD 1TB,Electronics,Samsung,10,11000,4.8
+17,Bookshelf,Furniture,IKEA,8,5500,4.1
+18,Travel Backpack,Accessories,Samsonite,0,9500,4.6
+19,Water Bottle Stainless Steel,Accessories,Milton,100,800,4.2
+20,Coffee Mug,Accessories,Ember,15,12500,4.5
+21,iPad Pro 11-inch,Electronics,Apple,5,85000,4.9
+22,Fountain Pen,Accessories,Lamy,40,2500,4.6
+23,Notebook A5,Accessories,Moleskine,60,1500,4.4
+24,Desk Organizer,Furniture,Oakywood,20,3500,4.7
+25,Air Purifier,Appliances,Dyson,7,45000,4.8

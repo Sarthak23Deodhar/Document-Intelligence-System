@@ -1,0 +1,4 @@
+pandas==3.1.2
+pdfplumber==0.11.11
+openpyxl==3.1.5
+pyspellchecker==0.9.1

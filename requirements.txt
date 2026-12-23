@@ -1,5 +1,2 @@
-pandas
-pdfplumber
-openpyxl
-customtkinter
-pyspellchecker
+-r requirements-core.txt
+customtkinter==6.0.0
